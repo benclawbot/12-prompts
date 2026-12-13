@@ -1,5 +1,8 @@
 # 12-prompts
 
+![12 Prompts · Project House](assets/project-house-hero.svg)
+
+
 **Twelve evidence-aware thinking frameworks, one router, three AI environments.** An independent, English-language rewrite inspired by the framework *categories* collected in [hskelp9527-pixel/twelve-prompts](https://github.com/hskelp9527-pixel/twelve-prompts), which attributes the original Chinese prompts to [@Khazix0918](https://x.com/Khazix0918). This repository does **not** reproduce or claim to translate the original copyrighted Chinese prompt text.
 
 ## What it does
